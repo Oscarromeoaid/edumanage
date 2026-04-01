@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    body {
+        @apply bg-stone-950 text-stone-100;
+        font-family: 'Space Grotesk', sans-serif;
+    }
+}
+
+@layer components {
+    .app-shell {
+        @apply min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(251,191,36,0.22),_transparent_28%),radial-gradient(circle_at_top_right,_rgba(56,189,248,0.18),_transparent_24%),linear-gradient(180deg,_#0c0a09_0%,_#1c1917_100%)];
+    }
+
+    .panel {
+        @apply rounded-3xl border border-white/10 bg-white/5 shadow-2xl shadow-black/20 backdrop-blur;
+    }
+
+    .panel-soft {
+        @apply rounded-2xl border border-white/10 bg-white/5;
+    }
+
+    .field {
+        @apply mt-2 w-full rounded-2xl border border-white/10 bg-stone-900/80 px-4 py-3 text-sm text-stone-100 placeholder:text-stone-500 focus:border-amber-300 focus:outline-none focus:ring-0;
+    }
+
+    .label {
+        @apply text-sm font-medium text-stone-200;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-2xl bg-amber-300 px-5 py-3 text-sm font-semibold text-stone-950 transition hover:bg-amber-200;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-2xl border border-white/15 px-5 py-3 text-sm font-semibold text-stone-100 transition hover:bg-white/5;
+    }
+
+    .stat-card {
+        @apply panel p-5;
+    }
+}
